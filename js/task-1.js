@@ -1,7 +1,7 @@
 function makeTransaction(quantity, pricePerDroid, customerCredits) {
   const fullPrice = quantity * pricePerDroid;
   if (fullPrice <= customerCredits) {
-    return `You ordered ${quantity} droids worth ${fullPrice}!`;
+    return `You ordered ${quantity} droids worth ${fullPrice} credits!`;
   } else {
     return "Insufficient funds!";
   }
